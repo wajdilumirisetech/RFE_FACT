@@ -1,0 +1,18 @@
+version: 2
+
+models:
+  - name: stg_factures
+    description: "Factures staging depuis pivot_facturx"
+    columns:
+      - name: id_facture
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_lignes_facture
+    description: "Lignes de facture depuis pivot_facturx"
+    columns:
+      - name: id_ligne
+        tests:
+          - unique
+          - not_null

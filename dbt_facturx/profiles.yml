@@ -1,13 +1,13 @@
 dbt_facturx:
   target: dev
+
   outputs:
     dev:
       type: postgres
-      host: host.docker.internal
-      port: 5432
+      host: localhost
       user: RFE_FACT
       password: rfe
+      port: 5432
       dbname: RFE_FACTURX
-      schema: pivot_facturx
+      schema: DBT_FACTURX
       threads: 4
-
